@@ -42,20 +42,6 @@
 "preferred_label": "耶路撒冷"
 },
 {
-"id": "keyterm:Strength",
-"type": "keyterm",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "力量"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "愛"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.2409,
@@ -70,11 +56,39 @@
 "preferred_label": "猶大支派"
 },
 {
+"id": "keyterm:Strength",
+"type": "keyterm",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "力量"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "愛"
+},
+{
+"id": "keyterm:BringHonorAndGloryOnOneself",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "使自己得尊榮"
+},
+{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "犯罪"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "做工"
 },
 {
 "id": "person:Israel",
@@ -91,11 +105,11 @@
 "preferred_label": "詭詐（行為）"
 },
 {
-"id": "keyterm:MightyOne",
+"id": "keyterm:Defilement",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "勇士"
+"preferred_label": "玷污（行為）"
 },
 {
 "id": "keyterm:AppointedFeast",
@@ -105,25 +119,11 @@
 "preferred_label": "節期"
 },
 {
-"id": "keyterm:Defilement",
+"id": "keyterm:MightyOne",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "玷污（行為）"
-},
-{
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "做工"
-},
-{
-"id": "keyterm:BringHonorAndGloryOnOneself",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "使自己得尊榮"
+"preferred_label": "勇士"
 },
 {
 "id": "realia:Train",
@@ -133,25 +133,11 @@
 "preferred_label": "衣襟"
 },
 {
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "草"
-},
-{
 "id": "fauna:Deer",
 "type": "fauna",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "鹿"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "羊群"
 },
 {
 "id": "realia:CastingNet",
@@ -161,18 +147,11 @@
 "preferred_label": "撒網"
 },
 {
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "山羊"
-},
-{
-"id": "realia:Winepress",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "壓酒池"
+"preferred_label": "房屋"
 },
 {
 "id": "realia:Net",
@@ -182,11 +161,11 @@
 "preferred_label": "網"
 },
 {
-"id": "realia:House",
-"type": "realia",
+"id": "fauna:Goat",
+"type": "fauna",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "房屋"
+"preferred_label": "山羊"
 },
 {
 "id": "realia:Yoke",
@@ -194,6 +173,27 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "軛"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "羊群"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "草"
+},
+{
+"id": "realia:Winepress",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "壓酒池"
 }
 ]
 }
@@ -251,6 +251,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大"
+},
+{
 "id": "keyterm:Work",
 "type": "keyterm",
 "confidence": 0.6,
@@ -263,13 +270,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "猶大支派"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大"
 }
 ]
 }
@@ -296,18 +296,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "keyterm:AppointedFeast",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "節期"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -410,11 +410,11 @@
 "preferred_label": "衣襟"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
+"id": "keyterm:BringHonorAndGloryOnOneself",
+"type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "耶和華"
+"preferred_label": "使自己得尊榮"
 },
 {
 "id": "keyterm:Defilement",
@@ -422,6 +422,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "玷污（行為）"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "place:Jerusalem",
@@ -436,13 +443,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "犯罪"
-},
-{
-"id": "keyterm:BringHonorAndGloryOnOneself",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "使自己得尊榮"
 }
 ]
 }
@@ -492,18 +492,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Net",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "網"
-},
-{
 "id": "realia:CastingNet",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "撒網"
+},
+{
+"id": "realia:Net",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "網"
 }
 ]
 }
@@ -589,18 +589,18 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
 "id": "keyterm:MightyOne",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "勇士"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "猶大"
 },
 {
 "id": "group:Judah",
@@ -747,11 +747,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
+"id": "person:Israel",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "耶路撒冷"
+"preferred_label": "以色列"
 },
 {
 "id": "deity:Lord",
@@ -761,11 +761,11 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "person:Israel",
-"type": "person",
+"id": "place:Jerusalem",
+"type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "以色列"
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -848,11 +848,18 @@
 "preferred_label": "綿羊"
 },
 {
-"id": "group:Gentile",
-"type": "group",
+"id": "keyterm:Instruction",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "外邦人"
+"preferred_label": "訓誨"
+},
+{
+"id": "keyterm:HaveAVision",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "見異象"
 },
 {
 "id": "keyterm:Dishonor",
@@ -860,13 +867,6 @@
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "使蒙羞／褻瀆"
-},
-{
-"id": "keyterm:Instruction",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "訓誨"
 },
 {
 "id": "keyterm:Sabbath",
@@ -883,81 +883,18 @@
 "preferred_label": "熱情"
 },
 {
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "外邦人"
+},
+{
 "id": "keyterm:Utterance",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "默示"
-},
-{
-"id": "keyterm:HaveAVision",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "見異象"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "帳幕的壇"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "祭壇"
-},
-{
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "弓"
-},
-{
-"id": "realia:Sackcloth",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "麻布"
-},
-{
-"id": "realia:StoneAltar",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "石壇"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "葡萄樹"
-},
-{
-"id": "realia:Tent",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "帳棚"
-},
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "五穀"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "房屋"
 },
 {
 "id": "realia:Wine",
@@ -967,6 +904,27 @@
 "preferred_label": "酒"
 },
 {
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "祭壇"
+},
+{
+"id": "realia:Tent",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "帳棚"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "葡萄樹"
+},
+{
 "id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1105,
@@ -974,11 +932,53 @@
 "preferred_label": "量度的葦子"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "房屋"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "祭壇"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "帳幕的壇"
+},
+{
+"id": "realia:Sackcloth",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "麻布"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "弓"
+},
+{
+"id": "flora:Grain",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "五穀"
+},
+{
+"id": "realia:StoneAltar",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "石壇"
 }
 ]
 }
@@ -1005,6 +1005,13 @@
 "resource": [],
 "acai": [
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "keyterm:Horn",
 "type": "keyterm",
 "confidence": 0.375,
@@ -1017,13 +1024,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "耶路撒冷"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "以色列"
 },
 {
 "id": "realia:Tent",
@@ -1071,13 +1071,6 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -1097,6 +1090,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "節期"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -1123,18 +1123,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶和華"
-},
-{
 "id": "keyterm:AppointedFeast",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "節期"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶和華"
 },
 {
 "id": "realia:StoneAltar",
@@ -1144,11 +1144,11 @@
 "preferred_label": "石壇"
 },
 {
-"id": "realia:House",
+"id": "realia:TempleAltar",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "房屋"
+"preferred_label": "祭壇"
 },
 {
 "id": "realia:TabernacleAltar",
@@ -1158,11 +1158,11 @@
 "preferred_label": "帳幕的壇"
 },
 {
-"id": "realia:TempleAltar",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
-"preferred_label": "祭壇"
+"preferred_label": "房屋"
 },
 {
 "id": "realia:Altar",
@@ -1196,18 +1196,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 },
 {
 "id": "realia:MeasuringReed",
@@ -1248,18 +1248,18 @@
 "preferred_label": "耶和華"
 },
 {
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "外邦人"
-},
-{
 "id": "keyterm:Instruction",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "訓誨"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "外邦人"
 }
 ]
 }
@@ -1378,18 +1378,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Horn",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "角"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Horn",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "角"
 },
 {
 "id": "fauna:Lamb",
@@ -1544,18 +1544,18 @@
 "preferred_label": "毒草"
 },
 {
-"id": "flora:Wormwood",
-"type": "flora",
-"confidence": 0.1775,
-"match_method": "canonical",
-"preferred_label": "茵蔯"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.1775,
 "match_method": "canonical",
 "preferred_label": "箭"
+},
+{
+"id": "flora:Wormwood",
+"type": "flora",
+"confidence": 0.1775,
+"match_method": "canonical",
+"preferred_label": "茵蔯"
 },
 {
 "id": "keyterm:Arrow",
@@ -1572,13 +1572,6 @@
 "preferred_label": "完全"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.1688,
-"match_method": "canonical",
-"preferred_label": "平安"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.1688,
@@ -1586,11 +1579,11 @@
 "preferred_label": "慈愛（團結互助）"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1088,
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1688,
 "match_method": "canonical",
-"preferred_label": "獅子"
+"preferred_label": "平安"
 },
 {
 "id": "flora:Chicory",
@@ -1598,13 +1591,6 @@
 "confidence": 0.1088,
 "match_method": "canonical",
 "preferred_label": "苦菜"
-},
-{
-"id": "realia:HewnStone",
-"type": "realia",
-"confidence": 0.1088,
-"match_method": "canonical",
-"preferred_label": "鑿成的石頭"
 },
 {
 "id": "realia:Bow",
@@ -1619,6 +1605,20 @@
 "confidence": 0.1088,
 "match_method": "canonical",
 "preferred_label": "熊"
+},
+{
+"id": "realia:HewnStone",
+"type": "realia",
+"confidence": 0.1088,
+"match_method": "canonical",
+"preferred_label": "鑿成的石頭"
+},
+{
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1088,
+"match_method": "canonical",
+"preferred_label": "獅子"
 }
 ]
 }
@@ -1659,27 +1659,6 @@
 "preferred_label": "慈愛（團結互助）"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "犯罪"
-},
-{
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "箭"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "拯救"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.1568,
@@ -1694,11 +1673,18 @@
 "preferred_label": "盼望"
 },
 {
-"id": "keyterm:Forgive",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1568,
 "match_method": "canonical",
-"preferred_label": "赦免"
+"preferred_label": "犯罪"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "完全"
 },
 {
 "id": "keyterm:Redeem",
@@ -1715,11 +1701,25 @@
 "preferred_label": "懼怕"
 },
 {
-"id": "keyterm:Complete",
+"id": "keyterm:Arrow",
 "type": "keyterm",
 "confidence": 0.1568,
 "match_method": "canonical",
-"preferred_label": "完全"
+"preferred_label": "箭"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "拯救"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "赦免"
 },
 {
 "id": "keyterm:IntactState",
@@ -1743,13 +1743,6 @@
 "preferred_label": "箭"
 },
 {
-"id": "flora:Wormwood",
-"type": "flora",
-"confidence": 0.1536,
-"match_method": "canonical",
-"preferred_label": "茵蔯"
-},
-{
 "id": "realia:Pit",
 "type": "realia",
 "confidence": 0.1536,
@@ -1757,11 +1750,32 @@
 "preferred_label": "坑"
 },
 {
-"id": "fauna:Lion",
+"id": "flora:Wormwood",
+"type": "flora",
+"confidence": 0.1536,
+"match_method": "canonical",
+"preferred_label": "茵蔯"
+},
+{
+"id": "fauna:Bird",
 "type": "fauna",
 "confidence": 0.0968,
 "match_method": "canonical",
-"preferred_label": "獅子"
+"preferred_label": "鳥"
+},
+{
+"id": "flora:Chicory",
+"type": "flora",
+"confidence": 0.0968,
+"match_method": "canonical",
+"preferred_label": "苦菜"
+},
+{
+"id": "realia:Yoke",
+"type": "realia",
+"confidence": 0.0968,
+"match_method": "canonical",
+"preferred_label": "軛"
 },
 {
 "id": "realia:Bow",
@@ -1778,13 +1792,6 @@
 "preferred_label": "熊"
 },
 {
-"id": "fauna:Bird",
-"type": "fauna",
-"confidence": 0.0968,
-"match_method": "canonical",
-"preferred_label": "鳥"
-},
-{
 "id": "realia:HewnStone",
 "type": "realia",
 "confidence": 0.0968,
@@ -1792,18 +1799,11 @@
 "preferred_label": "鑿成的石頭"
 },
 {
-"id": "flora:Chicory",
-"type": "flora",
+"id": "fauna:Lion",
+"type": "fauna",
 "confidence": 0.0968,
 "match_method": "canonical",
-"preferred_label": "苦菜"
-},
-{
-"id": "realia:Yoke",
-"type": "realia",
-"confidence": 0.0968,
-"match_method": "canonical",
-"preferred_label": "軛"
+"preferred_label": "獅子"
 }
 ]
 }
@@ -2443,18 +2443,18 @@
 "preferred_label": "坑"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "懼怕"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "耶和華"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "懼怕"
 },
 {
 "id": "fauna:Bird",
@@ -2614,18 +2614,11 @@
 "preferred_label": "烏斯"
 },
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:Punishment",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "委派"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "受膏"
+"preferred_label": "懲罰"
 },
 {
 "id": "keyterm:KindlyDisposed",
@@ -2635,18 +2628,11 @@
 "preferred_label": "施恩憐憫"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
+"id": "place:Sodom",
+"type": "place",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "玷污（行為）"
-},
-{
-"id": "keyterm:BelieveIn",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "信靠"
+"preferred_label": "所多瑪"
 },
 {
 "id": "keyterm:Complete",
@@ -2656,25 +2642,32 @@
 "preferred_label": "完全"
 },
 {
-"id": "keyterm:Punishment",
+"id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "懲罰"
+"preferred_label": "委派"
 },
 {
-"id": "place:Sodom",
-"type": "place",
+"id": "keyterm:BelieveIn",
+"type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "所多瑪"
+"preferred_label": "信靠"
 },
 {
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1195,
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "豺狗"
+"preferred_label": "玷污（行為）"
+},
+{
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "受膏"
 },
 {
 "id": "fauna:Ostrich",
@@ -2684,11 +2677,18 @@
 "preferred_label": "鴕鳥"
 },
 {
-"id": "realia:PurpleCloth",
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1195,
+"match_method": "canonical",
+"preferred_label": "豺狗"
+},
+{
+"id": "realia:ClayJar",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "紫色布"
+"preferred_label": "陶罐"
 },
 {
 "id": "fauna:Vulture",
@@ -2698,11 +2698,11 @@
 "preferred_label": "禿鷹"
 },
 {
-"id": "realia:ClayJar",
+"id": "realia:PurpleCloth",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "陶罐"
+"preferred_label": "紫色布"
 }
 ]
 }
@@ -2729,18 +2729,18 @@
 "resource": [],
 "acai": [
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.74,
-"match_method": "canonical",
-"preferred_label": "鴕鳥"
-},
-{
 "id": "fauna:Jackal",
 "type": "fauna",
 "confidence": 0.74,
 "match_method": "canonical",
 "preferred_label": "豺狗"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.74,
+"match_method": "canonical",
+"preferred_label": "鴕鳥"
 }
 ]
 }
@@ -2836,18 +2836,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "耶路撒冷"
-},
-{
 "id": "keyterm:BelieveIn",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "信靠"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "耶路撒冷"
 }
 ]
 }
@@ -2995,11 +2995,11 @@
 "preferred_label": "烏斯"
 },
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "委派"
+"preferred_label": "完全"
 },
 {
 "id": "keyterm:Ardour",
@@ -3023,11 +3023,11 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Complete",
+"id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "完全"
+"preferred_label": "委派"
 }
 ]
 }
@@ -3054,11 +3054,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Appoint",
+"id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "委派"
+"preferred_label": "完全"
 },
 {
 "id": "keyterm:Ardour",
@@ -3066,6 +3066,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "熱情"
+},
+{
+"id": "place:Edom",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "以東"
 },
 {
 "id": "place:Jerusalem",
@@ -3082,18 +3089,11 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Complete",
+"id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "完全"
-},
-{
-"id": "place:Edom",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "以東"
+"preferred_label": "委派"
 }
 ]
 }
@@ -3141,25 +3141,11 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "猶大"
-},
-{
-"id": "keyterm:Ardour",
+"id": "keyterm:Woe",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "熱情"
-},
-{
-"id": "keyterm:RoundDance",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "圓圈舞"
+"preferred_label": "有禍了（悲哀）"
 },
 {
 "id": "keyterm:Possess",
@@ -3169,11 +3155,18 @@
 "preferred_label": "使…為業"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "place:Egypt",
+"type": "place",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "猶大支派"
+"preferred_label": "埃及"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "熱情"
 },
 {
 "id": "place:Assyria",
@@ -3183,39 +3176,32 @@
 "preferred_label": "亞述"
 },
 {
-"id": "keyterm:Woe",
+"id": "keyterm:RoundDance",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "有禍了（悲哀）"
+"preferred_label": "圓圈舞"
 },
 {
-"id": "place:Egypt",
-"type": "place",
+"id": "person:Judah.4",
+"type": "person",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "埃及"
+"preferred_label": "猶大"
 },
 {
-"id": "realia:House",
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "猶大支派"
+},
+{
+"id": "realia:Money",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "房屋"
-},
-{
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "豺狗"
-},
-{
-"id": "realia:Crown",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "王冠"
+"preferred_label": "金錢"
 },
 {
 "id": "realia:Hand-mill",
@@ -3225,11 +3211,25 @@
 "preferred_label": "手磨"
 },
 {
-"id": "realia:Money",
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "金錢"
+"preferred_label": "房屋"
+},
+{
+"id": "realia:Crown",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "王冠"
+},
+{
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "豺狗"
 }
 ]
 }
@@ -3279,6 +3279,13 @@
 "resource": [],
 "acai": [
 {
+"id": "keyterm:Woe",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "有禍了（悲哀）"
+},
+{
 "id": "keyterm:RoundDance",
 "type": "keyterm",
 "confidence": 0.225,
@@ -3293,11 +3300,11 @@
 "preferred_label": "犯罪"
 },
 {
-"id": "keyterm:Woe",
-"type": "keyterm",
-"confidence": 0.225,
+"id": "realia:Hand-mill",
+"type": "realia",
+"confidence": 0.165,
 "match_method": "canonical",
-"preferred_label": "有禍了（悲哀）"
+"preferred_label": "手磨"
 },
 {
 "id": "realia:Crown",
@@ -3305,13 +3312,6 @@
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "王冠"
-},
-{
-"id": "realia:Hand-mill",
-"type": "realia",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "手磨"
 }
 ]
 }
