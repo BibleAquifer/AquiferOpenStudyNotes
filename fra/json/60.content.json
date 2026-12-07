@@ -21,13 +21,6 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Pontus",
-"type": "place",
-"confidence": 0.8,
-"match_method": "canonical",
-"preferred_label": "Pont"
-},
-{
 "id": "place:Cappadocia",
 "type": "place",
 "confidence": 0.8,
@@ -42,11 +35,25 @@
 "preferred_label": "Galatie"
 },
 {
+"id": "place:Pontus",
+"type": "place",
+"confidence": 0.8,
+"match_method": "canonical",
+"preferred_label": "Pont"
+},
+{
 "id": "place:Bithynia",
 "type": "place",
 "confidence": 0.8,
 "match_method": "canonical",
 "preferred_label": "Bithynie"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jésus"
 },
 {
 "id": "person:Peter",
@@ -61,13 +68,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Asie"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jésus"
 },
 {
 "id": "keyterm:Chosen",
@@ -115,6 +115,13 @@
 "preferred_label": "Saint-Esprit"
 },
 {
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "faire la paix"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -129,11 +136,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Peace",
+"id": "keyterm:Blood",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "faire la paix"
+"preferred_label": "sang"
 },
 {
 "id": "keyterm:Favor",
@@ -141,13 +148,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "faveur"
-},
-{
-"id": "keyterm:Blood",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "sang"
 }
 ]
 }
@@ -181,11 +181,11 @@
 "preferred_label": "espérance"
 },
 {
-"id": "keyterm:Resurrection",
+"id": "keyterm:Mercy",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "résurrection"
+"preferred_label": "pitié"
 },
 {
 "id": "person:Jesus.2",
@@ -202,18 +202,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "vie"
-},
-{
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "pitié"
+"preferred_label": "résurrection"
 },
 {
 "id": "keyterm:Bless",
@@ -221,6 +214,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "bénir"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "vie"
 }
 ]
 }
@@ -282,13 +282,6 @@
 "preferred_label": "gloire"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "espérance"
-},
-{
 "id": "keyterm:Imperishable",
 "type": "keyterm",
 "confidence": 0.2429,
@@ -296,32 +289,11 @@
 "preferred_label": "impérissable"
 },
 {
-"id": "keyterm:Mercy",
+"id": "keyterm:Hope",
 "type": "keyterm",
-"confidence": 0.2143,
+"confidence": 0.2429,
 "match_method": "canonical",
-"preferred_label": "pitié"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
-"id": "keyterm:Undefiled",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "pur"
-},
-{
-"id": "keyterm:CauseOfJoy",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "sujet de joie"
+"preferred_label": "espérance"
 },
 {
 "id": "keyterm:Heaven",
@@ -331,18 +303,18 @@
 "preferred_label": "ciel"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Mercy",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "pitié"
 },
 {
-"id": "keyterm:Love",
+"id": "keyterm:Undefiled",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "amour"
+"preferred_label": "pur"
 },
 {
 "id": "keyterm:Ability",
@@ -357,6 +329,34 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "bénir"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "keyterm:CauseOfJoy",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "sujet de joie"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "résurrection"
 },
 {
 "id": "keyterm:Interpret",
@@ -397,18 +397,18 @@
 "preferred_label": "impérissable"
 },
 {
-"id": "keyterm:Undefiled",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "pur"
-},
-{
 "id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "ciel"
+},
+{
+"id": "keyterm:Undefiled",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "pur"
 }
 ]
 }
@@ -442,18 +442,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "salut"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:Believe",
@@ -584,25 +584,18 @@
 "preferred_label": "Saint-Esprit"
 },
 {
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "ciel"
+},
+{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "salut"
-},
-{
-"id": "keyterm:Speak",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "parler en prophète"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "bonne nouvelle"
 },
 {
 "id": "deity:Angel",
@@ -619,18 +612,18 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "ciel"
-},
-{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "faveur"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Serve",
@@ -640,11 +633,18 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Speak",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "parler en prophète"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -678,18 +678,18 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Saint-Esprit"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "gloire"
 }
 ]
 }
@@ -716,18 +716,11 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:HolySpirit",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Saint-Esprit"
-},
-{
-"id": "keyterm:GoodNews",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "bonne nouvelle"
+"preferred_label": "ciel"
 },
 {
 "id": "deity:Angel",
@@ -737,11 +730,11 @@
 "preferred_label": "Un ange"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
+"id": "deity:HolySpirit",
+"type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "ciel"
+"preferred_label": "Saint-Esprit"
 },
 {
 "id": "keyterm:Serve",
@@ -749,6 +742,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "servir"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -775,13 +775,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "espérance"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -801,6 +794,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "faveur"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "espérance"
 }
 ]
 }
@@ -834,11 +834,11 @@
 "preferred_label": "saint"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "espérance"
+"preferred_label": "Jésus"
 },
 {
 "id": "deity:Lord",
@@ -848,11 +848,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Hope",
+"type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "Jésus"
+"preferred_label": "espérance"
+},
+{
+"id": "keyterm:Liberation",
+"type": "keyterm",
+"confidence": 0.2222,
+"match_method": "canonical",
+"preferred_label": "libération"
 },
 {
 "id": "keyterm:CallUpon",
@@ -869,67 +876,11 @@
 "preferred_label": "sans défaut"
 },
 {
-"id": "keyterm:Liberation",
-"type": "keyterm",
-"confidence": 0.2222,
-"match_method": "canonical",
-"preferred_label": "libération"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
 "id": "keyterm:AboveCriticism",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "irréprochable"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "keyterm:Mind.2",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "pensée"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "crainte"
 },
 {
 "id": "keyterm:Worthless",
@@ -939,11 +890,18 @@
 "preferred_label": "sans valeur"
 },
 {
-"id": "keyterm:Decided",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.2,
 "match_method": "canonical",
-"preferred_label": "décider"
+"preferred_label": "résurrection"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "faveur"
 },
 {
 "id": "keyterm:Blood",
@@ -951,6 +909,48 @@
 "confidence": 0.2,
 "match_method": "canonical",
 "preferred_label": "sang"
+},
+{
+"id": "keyterm:Mind.2",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "pensée"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "décider"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "crainte"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.2,
+"match_method": "canonical",
+"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Faithfulness",
@@ -1029,18 +1029,18 @@
 "preferred_label": "invoquer"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "décider"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Fear",
@@ -1119,13 +1119,6 @@
 "preferred_label": "sans défaut"
 },
 {
-"id": "keyterm:AboveCriticism",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "irréprochable"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -1138,6 +1131,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "sang"
+},
+{
+"id": "keyterm:AboveCriticism",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "irréprochable"
 },
 {
 "id": "fauna:Lamb",
@@ -1217,18 +1217,11 @@
 "preferred_label": "amour fraternel"
 },
 {
-"id": "keyterm:Unhypocritical",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "sans hypocrisie"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "pur"
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Truth",
@@ -1238,6 +1231,13 @@
 "preferred_label": "vérité"
 },
 {
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "pur"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1245,11 +1245,11 @@
 "preferred_label": "amour"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Unhypocritical",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "sans hypocrisie"
 }
 ]
 }
@@ -1290,25 +1290,32 @@
 "preferred_label": "amour fraternel"
 },
 {
-"id": "keyterm:Hypocrisy",
+"id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "hypocrisie"
+"preferred_label": "salut"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "bon"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "amour"
+},
+{
+"id": "keyterm:Unhypocritical",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "sans hypocrisie"
 },
 {
 "id": "keyterm:Truth",
@@ -1318,11 +1325,46 @@
 "preferred_label": "vérité"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Pure",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "pur"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "cœur"
+},
+{
+"id": "keyterm:Rational",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "rationnel"
 },
 {
 "id": "keyterm:Unadulterated",
@@ -1339,60 +1381,18 @@
 "preferred_label": "impérissable"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "vie"
 },
 {
-"id": "keyterm:Pure",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "pur"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Good",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "bon"
-},
-{
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "salut"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "bonne nouvelle"
-},
-{
-"id": "keyterm:Unhypocritical",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "sans hypocrisie"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "rationnel"
+"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Word",
@@ -1402,18 +1402,18 @@
 "preferred_label": "parole"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
 "id": "keyterm:LongFor",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "désirer ardemment"
+},
+{
+"id": "keyterm:Hypocrisy",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "hypocrisie"
 },
 {
 "id": "keyterm:Always",
@@ -1423,18 +1423,18 @@
 "preferred_label": "toujours"
 },
 {
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1543,
-"match_method": "canonical",
-"preferred_label": "herbe"
-},
-{
 "id": "flora:WildFlower",
 "type": "flora",
 "confidence": 0.1543,
 "match_method": "canonical",
 "preferred_label": "fleur sauvage"
+},
+{
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1543,
+"match_method": "canonical",
+"preferred_label": "herbe"
 }
 ]
 }
@@ -1468,6 +1468,13 @@
 "preferred_label": "pur"
 },
 {
+"id": "keyterm:Rational",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "rationnel"
+},
+{
 "id": "keyterm:LongFor",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1480,13 +1487,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "salut"
-},
-{
-"id": "keyterm:Rational",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "rationnel"
 }
 ]
 }
@@ -1558,18 +1558,18 @@
 "preferred_label": "rejeter"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "vie"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Chosen",
@@ -1617,13 +1617,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Reject",
-"type": "keyterm",
-"confidence": 0.3571,
-"match_method": "canonical",
-"preferred_label": "rejeter"
-},
-{
 "id": "keyterm:Priesthood",
 "type": "keyterm",
 "confidence": 0.3571,
@@ -1631,11 +1624,11 @@
 "preferred_label": "sacerdoce"
 },
 {
-"id": "keyterm:Believe",
+"id": "keyterm:Reject",
 "type": "keyterm",
-"confidence": 0.3286,
+"confidence": 0.3571,
 "match_method": "canonical",
-"preferred_label": "croire"
+"preferred_label": "rejeter"
 },
 {
 "id": "keyterm:Holy",
@@ -1643,6 +1636,13 @@
 "confidence": 0.3286,
 "match_method": "canonical",
 "preferred_label": "saint"
+},
+{
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.3286,
+"match_method": "canonical",
+"preferred_label": "croire"
 },
 {
 "id": "keyterm:Life",
@@ -1659,18 +1659,18 @@
 "preferred_label": "pierre angulaire"
 },
 {
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.2429,
-"match_method": "canonical",
-"preferred_label": "Jérusalem"
-},
-{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.2429,
 "match_method": "canonical",
 "preferred_label": "pierre d'achoppement"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.2429,
+"match_method": "canonical",
+"preferred_label": "Jérusalem"
 },
 {
 "id": "keyterm:Mercy",
@@ -1680,11 +1680,25 @@
 "preferred_label": "pitié"
 },
 {
+"id": "keyterm:Scripture",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Écritures"
+},
+{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Disbelieve",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "ne pas croire"
 },
 {
 "id": "keyterm:Ability",
@@ -1699,20 +1713,6 @@
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "offrande"
-},
-{
-"id": "keyterm:Disbelieve",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "ne pas croire"
-},
-{
-"id": "keyterm:Scripture",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Écritures"
 },
 {
 "id": "realia:House",
@@ -1753,18 +1753,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Priesthood",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "offrande"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "saint"
+"preferred_label": "sacerdoce"
 },
 {
 "id": "person:Jesus.2",
@@ -1781,6 +1774,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
@@ -1788,18 +1788,18 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Priesthood",
+"id": "keyterm:Offering",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "sacerdoce"
+"preferred_label": "offrande"
 },
 {
-"id": "keyterm:Ability",
+"id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "capacité"
+"preferred_label": "saint"
 },
 {
 "id": "realia:House",
@@ -1868,13 +1868,6 @@
 "preferred_label": "Jérusalem"
 },
 {
-"id": "keyterm:Reject",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "rejeter"
-},
-{
 "id": "keyterm:Scripture",
 "type": "keyterm",
 "confidence": 0.3,
@@ -1887,6 +1880,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "ne pas croire"
+},
+{
+"id": "keyterm:Reject",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "rejeter"
 },
 {
 "id": "keyterm:Chosen",
@@ -2003,18 +2003,18 @@
 "preferred_label": "charnel"
 },
 {
-"id": "keyterm:Beloved",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "bien-aimé"
-},
-{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "demander"
+},
+{
+"id": "keyterm:Beloved",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "bien-aimé"
 }
 ]
 }
@@ -2048,6 +2048,13 @@
 "preferred_label": "charnel"
 },
 {
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "Gentils"
+},
+{
 "id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.375,
@@ -2060,13 +2067,6 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "Éternel"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "Gentils"
 },
 {
 "id": "keyterm:Glory",
@@ -2114,18 +2114,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "gloire"
-},
-{
 "id": "group:Gentile",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Gentils"
+},
+{
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "gloire"
 }
 ]
 }
@@ -2225,11 +2225,39 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.1725,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "être juste"
+},
+{
+"id": "person:Sarah",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Sara"
+},
+{
+"id": "keyterm:Good",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "bon"
+},
+{
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "amour"
 },
 {
 "id": "keyterm:Gentle",
@@ -2237,6 +2265,76 @@
 "confidence": 0.1725,
 "match_method": "canonical",
 "preferred_label": "doux"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "esprit"
+},
+{
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "pur"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "keyterm:GrantJustice",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "faire justice"
+},
+{
+"id": "keyterm:Unjust",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "injuste"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "prier"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "décider"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "saint"
+},
+{
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.1725,
+"match_method": "canonical",
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Hope",
@@ -2253,123 +2351,11 @@
 "preferred_label": "impérissable"
 },
 {
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "saint"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "prier"
-},
-{
-"id": "keyterm:Unjust",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "injuste"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "cœur"
-},
-{
-"id": "keyterm:GrantJustice",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "faire justice"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "pur"
-},
-{
-"id": "person:Sarah",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Sara"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
-"id": "keyterm:Good",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "bon"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Abraham"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.1725,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
 "id": "realia:GoldJewelry",
 "type": "realia",
 "confidence": 0.1225,
 "match_method": "canonical",
 "preferred_label": "bijoux en or"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1125,
-"match_method": "canonical",
-"preferred_label": "troupeau"
 },
 {
 "id": "realia:Clothing",
@@ -2379,11 +2365,25 @@
 "preferred_label": "vêtement"
 },
 {
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "troupeau"
+},
+{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1125,
 "match_method": "canonical",
 "preferred_label": "agneau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1125,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
@@ -2449,18 +2449,18 @@
 ],
 "acai": [
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "amour"
 },
 {
 "id": "keyterm:Fear",
@@ -2501,18 +2501,18 @@
 "preferred_label": "doux"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "crainte"
-},
-{
 "id": "keyterm:Good",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "bon"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "crainte"
 }
 ]
 }
@@ -2553,6 +2553,13 @@
 "preferred_label": "faveur"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
 "id": "keyterm:DoGood",
 "type": "keyterm",
 "confidence": 0.3,
@@ -2560,18 +2567,18 @@
 "preferred_label": "faire le bien"
 },
 {
+"id": "keyterm:Good",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "bon"
+},
+{
 "id": "keyterm:Unjust",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "injuste"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "pécher"
 },
 {
 "id": "keyterm:Gentle",
@@ -2586,13 +2593,6 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "crainte"
-},
-{
-"id": "keyterm:Good",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "bon"
 }
 ]
 }
@@ -2626,20 +2626,6 @@
 "preferred_label": "pécher"
 },
 {
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.24,
@@ -2647,11 +2633,11 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "être juste"
 },
 {
 "id": "keyterm:Life",
@@ -2661,6 +2647,20 @@
 "preferred_label": "vie"
 },
 {
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "décider"
+},
+{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.18,
@@ -2668,18 +2668,18 @@
 "preferred_label": "agneau"
 },
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "troupeau"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "chèvre"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "troupeau"
 }
 ]
 }
@@ -2706,11 +2706,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Sin",
+"id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "pécher"
+"preferred_label": "corps"
 },
 {
 "id": "keyterm:Just",
@@ -2720,18 +2720,18 @@
 "preferred_label": "être juste"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "corps"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "vie"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "pécher"
 }
 ]
 }
@@ -2795,46 +2795,11 @@
 "preferred_label": "crainte"
 },
 {
-"id": "keyterm:DoGood",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "faire le bien"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
-"id": "person:Abraham",
-"type": "person",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "Abraham"
-},
-{
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "espérance"
-},
-{
-"id": "keyterm:Imperishable",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "impérissable"
-},
-{
-"id": "keyterm:Pure",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "pur"
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Holy",
@@ -2844,11 +2809,32 @@
 "preferred_label": "saint"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.2143,
 "match_method": "canonical",
-"preferred_label": "prier"
+"preferred_label": "esprit"
+},
+{
+"id": "keyterm:DoGood",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "faire le bien"
+},
+{
+"id": "keyterm:Imperishable",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "impérissable"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "espérance"
 },
 {
 "id": "keyterm:Life",
@@ -2858,6 +2844,13 @@
 "preferred_label": "vie"
 },
 {
+"id": "person:Abraham",
+"type": "person",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "Abraham"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.2143,
@@ -2865,18 +2858,25 @@
 "preferred_label": "faveur"
 },
 {
+"id": "keyterm:Pure",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "pur"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.2143,
+"match_method": "canonical",
+"preferred_label": "prier"
+},
+{
 "id": "person:Sarah",
 "type": "person",
 "confidence": 0.2143,
 "match_method": "canonical",
 "preferred_label": "Sara"
-},
-{
-"id": "keyterm:Heart",
-"type": "keyterm",
-"confidence": 0.2143,
-"match_method": "canonical",
-"preferred_label": "cœur"
 },
 {
 "id": "realia:GoldJewelry",
@@ -2924,18 +2924,18 @@
 "preferred_label": "bijoux en or"
 },
 {
+"id": "keyterm:Heart",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "cœur"
+},
+{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "esprit"
-},
-{
-"id": "keyterm:Imperishable",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "impérissable"
 },
 {
 "id": "deity:Lord",
@@ -2945,11 +2945,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Heart",
+"id": "keyterm:Imperishable",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "impérissable"
 },
 {
 "id": "realia:Clothing",
@@ -2983,13 +2983,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:DoGood",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "faire le bien"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.6,
@@ -3009,6 +3002,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Sara"
+},
+{
+"id": "keyterm:DoGood",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "faire le bien"
 }
 ]
 }
@@ -3035,13 +3035,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "prier"
-},
-{
 "id": "keyterm:Life",
 "type": "keyterm",
 "confidence": 0.6,
@@ -3054,6 +3047,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "faveur"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "prier"
 }
 ]
 }
@@ -3087,18 +3087,11 @@
 "preferred_label": "bon"
 },
 {
-"id": "keyterm:Just",
+"id": "keyterm:Peace",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "keyterm:Tenderhearted",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "avoir le cœur tendre"
+"preferred_label": "faire la paix"
 },
 {
 "id": "deity:Lord",
@@ -3108,25 +3101,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "prier"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "faire la paix"
-},
-{
-"id": "keyterm:Sympathetic",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "compatissant"
+"preferred_label": "bénir"
 },
 {
 "id": "keyterm:Life",
@@ -3136,6 +3115,13 @@
 "preferred_label": "vie"
 },
 {
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "être juste"
+},
+{
 "id": "keyterm:Love",
 "type": "keyterm",
 "confidence": 0.24,
@@ -3143,11 +3129,25 @@
 "preferred_label": "amour"
 },
 {
-"id": "keyterm:Bless",
+"id": "keyterm:Sympathetic",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "bénir"
+"preferred_label": "compatissant"
+},
+{
+"id": "keyterm:Tenderhearted",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "avoir le cœur tendre"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "prier"
 }
 ]
 }
@@ -3212,11 +3212,11 @@
 "preferred_label": "bon"
 },
 {
-"id": "keyterm:Just",
+"id": "keyterm:Peace",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "être juste"
+"preferred_label": "faire la paix"
 },
 {
 "id": "deity:Lord",
@@ -3226,18 +3226,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Pray",
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
-"preferred_label": "prier"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "faire la paix"
+"preferred_label": "être juste"
 },
 {
 "id": "keyterm:Life",
@@ -3252,6 +3245,13 @@
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "amour"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "prier"
 }
 ]
 }
@@ -3330,46 +3330,11 @@
 "preferred_label": "crainte"
 },
 {
-"id": "keyterm:Just",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "keyterm:DoGood",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "faire le bien"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "saint"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Conscience",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "conscience"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "heureux"
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:InChrist",
@@ -3386,11 +3351,46 @@
 "preferred_label": "espérance"
 },
 {
-"id": "keyterm:Heart",
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Éternel"
+},
+{
+"id": "keyterm:DoGood",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "faire le bien"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "être juste"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "heureux"
+},
+{
+"id": "keyterm:Conscience",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "conscience"
+},
+{
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "saint"
 }
 ]
 }
@@ -3417,11 +3417,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
+"id": "keyterm:Heart",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "être juste"
+"preferred_label": "cœur"
 },
 {
 "id": "keyterm:Holy",
@@ -3431,20 +3431,6 @@
 "preferred_label": "saint"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "keyterm:Happy",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "heureux"
-},
-{
 "id": "keyterm:Hope",
 "type": "keyterm",
 "confidence": 0.375,
@@ -3452,11 +3438,25 @@
 "preferred_label": "espérance"
 },
 {
-"id": "keyterm:Heart",
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.375,
 "match_method": "canonical",
-"preferred_label": "cœur"
+"preferred_label": "être juste"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "heureux"
 },
 {
 "id": "keyterm:Fear",
@@ -3490,11 +3490,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Just",
+"id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "être juste"
+"preferred_label": "pécher"
 },
 {
 "id": "person:Jesus.2",
@@ -3511,18 +3511,18 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "être juste"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "corps"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "pécher"
 }
 ]
 }
@@ -3556,13 +3556,6 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Body.3",
-"type": "keyterm",
-"confidence": 0.38,
-"match_method": "canonical",
-"preferred_label": "corps"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.38,
@@ -3577,18 +3570,53 @@
 "preferred_label": "Jésus"
 },
 {
-"id": "keyterm:Resurrection",
+"id": "keyterm:Body.3",
 "type": "keyterm",
-"confidence": 0.24,
+"confidence": 0.38,
 "match_method": "canonical",
-"preferred_label": "résurrection"
+"preferred_label": "corps"
 },
 {
-"id": "keyterm:Conscience",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "conscience"
+"preferred_label": "baptême"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "être juste"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Noé"
+},
+{
+"id": "keyterm:Heaven",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "ciel"
+},
+{
+"id": "keyterm:Good",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "bon"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "proclamer"
 },
 {
 "id": "deity:Angel",
@@ -3605,53 +3633,18 @@
 "preferred_label": "pécher"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "baptême"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "ciel"
-},
-{
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "proclamer"
-},
-{
-"id": "keyterm:Good",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "bon"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "esprit"
+},
+{
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "résurrection"
 },
 {
 "id": "keyterm:Authority.2",
@@ -3661,11 +3654,18 @@
 "preferred_label": "autorité"
 },
 {
-"id": "person:Noah",
-"type": "person",
+"id": "keyterm:Conscience",
+"type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
-"preferred_label": "Noé"
+"preferred_label": "conscience"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "capacité"
 },
 {
 "id": "realia:Boat",
@@ -3727,13 +3727,6 @@
 "preferred_label": "esprit"
 },
 {
-"id": "person:Noah",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "Noé"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.375,
@@ -3746,6 +3739,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "proclamer"
+},
+{
+"id": "person:Noah",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "Noé"
 },
 {
 "id": "realia:Prison",
@@ -3831,11 +3831,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Resurrection",
+"id": "keyterm:Baptism",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "résurrection"
+"preferred_label": "baptême"
 },
 {
 "id": "keyterm:Salvation",
@@ -3845,25 +3845,11 @@
 "preferred_label": "salut"
 },
 {
-"id": "keyterm:Baptism",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "baptême"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Jésus"
-},
-{
-"id": "keyterm:Conscience",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "conscience"
 },
 {
 "id": "deity:Lord",
@@ -3873,11 +3859,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Body.3",
+"id": "keyterm:Resurrection",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "corps"
+"preferred_label": "résurrection"
 },
 {
 "id": "keyterm:Good",
@@ -3885,6 +3871,20 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "bon"
+},
+{
+"id": "keyterm:Body.3",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "corps"
+},
+{
+"id": "keyterm:Conscience",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "conscience"
 }
 ]
 }
@@ -3911,11 +3911,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Authority.2",
+"id": "keyterm:Heaven",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "autorité"
+"preferred_label": "ciel"
 },
 {
 "id": "deity:Angel",
@@ -3932,18 +3932,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "ciel"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "capacité"
+},
+{
+"id": "keyterm:Authority.2",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "autorité"
 }
 ]
 }
@@ -3970,13 +3970,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -3989,6 +3982,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "corps"
+},
+{
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "pécher"
 }
 ]
 }
@@ -4022,13 +4022,6 @@
 "preferred_label": "corps"
 },
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.35,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.35,
@@ -4043,39 +4036,11 @@
 "preferred_label": "vie"
 },
 {
-"id": "keyterm:Blaspheme",
+"id": "keyterm:Decided",
 "type": "keyterm",
-"confidence": 0.225,
+"confidence": 0.35,
 "match_method": "canonical",
-"preferred_label": "blasphémer"
-},
-{
-"id": "keyterm:Disgusting",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "abominable"
-},
-{
-"id": "keyterm:Spirit.2",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "esprit"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "bonne nouvelle"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Jésus"
+"preferred_label": "décider"
 },
 {
 "id": "group:Gentile",
@@ -4085,13 +4050,6 @@
 "preferred_label": "Gentils"
 },
 {
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "pécher"
-},
-{
 "id": "keyterm:Idolatry",
 "type": "keyterm",
 "confidence": 0.225,
@@ -4099,11 +4057,53 @@
 "preferred_label": "idolâtrie"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "pécher"
+},
+{
+"id": "keyterm:Spirit.2",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "esprit"
+},
+{
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
+"id": "keyterm:Blaspheme",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "blasphémer"
+},
+{
 "id": "keyterm:DailyLife",
 "type": "keyterm",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "vie quotidienne"
+},
+{
+"id": "keyterm:Disgusting",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "abominable"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -4130,11 +4130,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Disgusting",
-"type": "keyterm",
+"id": "group:Gentile",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "abominable"
+"preferred_label": "Gentils"
 },
 {
 "id": "keyterm:Idolatry",
@@ -4144,11 +4144,11 @@
 "preferred_label": "idolâtrie"
 },
 {
-"id": "group:Gentile",
-"type": "group",
+"id": "keyterm:Disgusting",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Gentils"
+"preferred_label": "abominable"
 }
 ]
 }
@@ -4175,25 +4175,11 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "décider"
-},
-{
 "id": "keyterm:Spirit.2",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "esprit"
-},
-{
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "bonne nouvelle"
 },
 {
 "id": "deity:Lord",
@@ -4203,6 +4189,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
 "id": "keyterm:Body.3",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4210,11 +4203,18 @@
 "preferred_label": "corps"
 },
 {
-"id": "keyterm:Life",
+"id": "keyterm:Decided",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "décider"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -4286,46 +4286,11 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Always",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "toujours"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "certainement !"
-},
-{
-"id": "person:Jesus.2",
-"type": "person",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "keyterm:Pray",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "prier"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.24,
-"match_method": "canonical",
-"preferred_label": "amour"
 },
 {
 "id": "keyterm:Sin",
@@ -4335,11 +4300,46 @@
 "preferred_label": "pécher"
 },
 {
+"id": "person:Jesus.2",
+"type": "person",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "Jésus"
+},
+{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.24,
 "match_method": "canonical",
 "preferred_label": "gloire"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "amour"
+},
+{
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "faveur"
+},
+{
+"id": "keyterm:Always",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "toujours"
+},
+{
+"id": "keyterm:Pray",
+"type": "keyterm",
+"confidence": 0.24,
+"match_method": "canonical",
+"preferred_label": "prier"
 }
 ]
 }
@@ -4366,18 +4366,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "pécher"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "amour"
 }
 ]
 }
@@ -4411,18 +4411,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "servir"
-},
-{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "faveur"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "servir"
 }
 ]
 }
@@ -4470,11 +4470,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Always",
+"id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "toujours"
+"preferred_label": "gloire"
 },
 {
 "id": "keyterm:Serve",
@@ -4484,11 +4484,11 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Always",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "toujours"
 }
 ]
 }
@@ -4581,34 +4581,6 @@
 "preferred_label": "partager"
 },
 {
-"id": "keyterm:Beloved",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "bien-aimé"
-},
-{
-"id": "keyterm:Just",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "être juste"
-},
-{
-"id": "keyterm:DoGood",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "faire le bien"
-},
-{
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.2063,
@@ -4623,11 +4595,11 @@
 "preferred_label": "Saint-Esprit"
 },
 {
-"id": "keyterm:GoodNews",
+"id": "keyterm:Beloved",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "bonne nouvelle"
+"preferred_label": "bien-aimé"
 },
 {
 "id": "keyterm:Judgment",
@@ -4637,11 +4609,18 @@
 "preferred_label": "jugement"
 },
 {
-"id": "keyterm:Happy",
+"id": "keyterm:DoGood",
 "type": "keyterm",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "heureux"
+"preferred_label": "faire le bien"
+},
+{
+"id": "keyterm:Just",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "être juste"
 },
 {
 "id": "keyterm:Faithfulness",
@@ -4649,6 +4628,27 @@
 "confidence": 0.2063,
 "match_method": "canonical",
 "preferred_label": "fidélité"
+},
+{
+"id": "keyterm:Happy",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "heureux"
+},
+{
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "nom"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -4720,13 +4720,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "nom"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.6,
@@ -4748,6 +4741,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
 "id": "keyterm:Happy",
 "type": "keyterm",
 "confidence": 0.6,
@@ -4755,11 +4755,11 @@
 "preferred_label": "heureux"
 },
 {
-"id": "keyterm:Glory",
+"id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "nom"
 }
 ]
 }
@@ -4845,18 +4845,18 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:GoodNews",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "bonne nouvelle"
-},
-{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "jugement"
+},
+{
+"id": "keyterm:GoodNews",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "bonne nouvelle"
 }
 ]
 }
@@ -4883,18 +4883,18 @@
 "resource": [],
 "acai": [
 {
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.5275,
-"match_method": "canonical",
-"preferred_label": "troupeau"
-},
-{
 "id": "fauna:Goat",
 "type": "fauna",
 "confidence": 0.5275,
 "match_method": "canonical",
 "preferred_label": "chèvre"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.5275,
+"match_method": "canonical",
+"preferred_label": "troupeau"
 },
 {
 "id": "keyterm:Glory",
@@ -4911,13 +4911,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Witness",
-"type": "keyterm",
-"confidence": 0.2625,
-"match_method": "canonical",
-"preferred_label": "témoignage"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.2625,
@@ -4932,6 +4925,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.2625,
+"match_method": "canonical",
+"preferred_label": "témoignage"
+},
+{
 "id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.2625,
@@ -4939,14 +4939,14 @@
 "preferred_label": "demander"
 },
 {
-"id": "realia:Crown",
+"id": "realia:Crown.2",
 "type": "realia",
 "confidence": 0.2025,
 "match_method": "canonical",
 "preferred_label": "couronne"
 },
 {
-"id": "realia:Crown.2",
+"id": "realia:Crown",
 "type": "realia",
 "confidence": 0.2025,
 "match_method": "canonical",
@@ -4984,11 +4984,11 @@
 "preferred_label": "Éternel"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
+"id": "person:Jesus.2",
+"type": "person",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "Jésus"
 },
 {
 "id": "keyterm:Favor",
@@ -4998,18 +4998,11 @@
 "preferred_label": "faveur"
 },
 {
-"id": "person:Jesus.2",
-"type": "person",
+"id": "keyterm:Glory",
+"type": "keyterm",
 "confidence": 0.3464,
 "match_method": "canonical",
-"preferred_label": "Jésus"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2864,
-"match_method": "canonical",
-"preferred_label": "chèvre"
+"preferred_label": "gloire"
 },
 {
 "id": "fauna:Flock",
@@ -5017,6 +5010,13 @@
 "confidence": 0.2864,
 "match_method": "canonical",
 "preferred_label": "troupeau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2864,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 },
 {
 "id": "keyterm:InChrist",
@@ -5054,46 +5054,11 @@
 "preferred_label": "Babylone"
 },
 {
-"id": "keyterm:True",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "vrai"
-},
-{
 "id": "person:Silas",
 "type": "person",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "Silas"
-},
-{
-"id": "keyterm:Witness",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "témoignage"
-},
-{
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
-"id": "keyterm:Peace",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "faire la paix"
-},
-{
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "capacité"
 },
 {
 "id": "keyterm:Surely",
@@ -5110,6 +5075,27 @@
 "preferred_label": "amour"
 },
 {
+"id": "keyterm:Peace",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "faire la paix"
+},
+{
+"id": "keyterm:True",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "vrai"
+},
+{
+"id": "keyterm:Witness",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "témoignage"
+},
+{
 "id": "person:Mark",
 "type": "person",
 "confidence": 0.1821,
@@ -5117,11 +5103,32 @@
 "preferred_label": "Marc"
 },
 {
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Ability",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "capacité"
+},
+{
 "id": "keyterm:Faithfulness",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "fidélité"
+},
+{
+"id": "realia:Crown.2",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "couronne"
 },
 {
 "id": "realia:Crown",
@@ -5136,13 +5143,6 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "lion"
-},
-{
-"id": "realia:Crown.2",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "couronne"
 }
 ]
 }
@@ -5183,18 +5183,18 @@
 "preferred_label": "chèvre"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "agneau"
-},
-{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "troupeau"
+},
+{
+"id": "fauna:Lamb",
+"type": "fauna",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "agneau"
 }
 ]
 }
@@ -5318,6 +5318,13 @@
 "preferred_label": "Éternel"
 },
 {
+"id": "keyterm:Glory",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "gloire"
+},
+{
 "id": "keyterm:Favor",
 "type": "keyterm",
 "confidence": 0.6,
@@ -5330,13 +5337,6 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "toujours"
-},
-{
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "gloire"
 }
 ]
 }
@@ -5370,13 +5370,6 @@
 "preferred_label": "vrai"
 },
 {
-"id": "person:Silas",
-"type": "person",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Silas"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -5391,11 +5384,11 @@
 "preferred_label": "faveur"
 },
 {
-"id": "keyterm:Faithfulness",
-"type": "keyterm",
+"id": "person:Silas",
+"type": "person",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "fidélité"
+"preferred_label": "Silas"
 },
 {
 "id": "keyterm:AskFor",
@@ -5403,6 +5396,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "demander"
+},
+{
+"id": "keyterm:Faithfulness",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "fidélité"
 }
 ]
 }
@@ -5475,13 +5475,6 @@
 ],
 "acai": [
 {
-"id": "keyterm:Love",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "amour"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.6,
@@ -5501,6 +5494,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "en Christ"
+},
+{
+"id": "keyterm:Love",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "amour"
 }
 ]
 }
