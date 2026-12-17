@@ -28,13 +28,6 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.4523,
-"match_method": "canonical",
-"preferred_label": "rebelar-se"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.4523,
@@ -42,11 +35,11 @@
 "preferred_label": "Jerusalém"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2409,
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.4523,
 "match_method": "canonical",
-"preferred_label": "Judá"
+"preferred_label": "rebelar-se"
 },
 {
 "id": "keyterm:Love",
@@ -54,6 +47,13 @@
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "amor"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "Judá"
 },
 {
 "id": "group:Judah",
@@ -70,11 +70,46 @@
 "preferred_label": "força"
 },
 {
+"id": "keyterm:Sin",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Pecar"
+},
+{
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "contaminação"
+},
+{
 "id": "keyterm:MightyOne",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "poderoso"
+},
+{
+"id": "keyterm:Deceit",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Engano"
+},
+{
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "festa fixa"
 },
 {
 "id": "keyterm:Work",
@@ -91,74 +126,11 @@
 "preferred_label": "granjear honra e glória para si mesmo"
 },
 {
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "festa fixa"
-},
-{
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "contaminação"
-},
-{
-"id": "keyterm:Sin",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Pecar"
-},
-{
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
-"id": "keyterm:Deceit",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Engano"
-},
-{
 "id": "realia:Train",
 "type": "realia",
 "confidence": 0.1195,
 "match_method": "canonical",
 "preferred_label": "cauda"
-},
-{
-"id": "realia:Winepress",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "lagar"
-},
-{
-"id": "fauna:Deer",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "veado"
-},
-{
-"id": "fauna:Flock",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "rebanho"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "erva"
 },
 {
 "id": "realia:CastingNet",
@@ -168,11 +140,25 @@
 "preferred_label": "rede de arremesso"
 },
 {
-"id": "realia:House",
+"id": "realia:Winepress",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "casa"
+"preferred_label": "lagar"
+},
+{
+"id": "fauna:Flock",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "rebanho"
+},
+{
+"id": "realia:Net",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "rede"
 },
 {
 "id": "fauna:Goat",
@@ -189,11 +175,25 @@
 "preferred_label": "jugo"
 },
 {
-"id": "realia:Net",
+"id": "flora:Grass",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "erva"
+},
+{
+"id": "fauna:Deer",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "veado"
+},
+{
+"id": "realia:House",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "rede"
+"preferred_label": "casa"
 }
 ]
 }
@@ -251,13 +251,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Work",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "trabalho"
-},
-{
 "id": "group:Judah",
 "type": "group",
 "confidence": 0.6,
@@ -270,6 +263,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Judá"
+},
+{
+"id": "keyterm:Work",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "trabalho"
 }
 ]
 }
@@ -334,18 +334,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "rebelar-se"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 }
 ]
 }
@@ -410,13 +410,6 @@
 "preferred_label": "cauda"
 },
 {
-"id": "keyterm:BringHonorAndGloryOnOneself",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "granjear honra e glória para si mesmo"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.375,
@@ -443,6 +436,13 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "contaminação"
+},
+{
+"id": "keyterm:BringHonorAndGloryOnOneself",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "granjear honra e glória para si mesmo"
 }
 ]
 }
@@ -530,13 +530,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "rebelar-se"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -549,6 +542,13 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "força"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "rebelar-se"
 },
 {
 "id": "realia:Yoke",
@@ -582,11 +582,11 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Judah",
-"type": "group",
+"id": "keyterm:MightyOne",
+"type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "Tribo de Judá"
+"preferred_label": "poderoso"
 },
 {
 "id": "deity:Lord",
@@ -596,11 +596,11 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:MightyOne",
-"type": "keyterm",
+"id": "group:Judah",
+"type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
-"preferred_label": "poderoso"
+"preferred_label": "Tribo de Judá"
 },
 {
 "id": "person:Judah.4",
@@ -679,18 +679,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "rebelar-se"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "realia:House",
@@ -820,18 +820,18 @@
 "preferred_label": "festa fixa"
 },
 {
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.2409,
-"match_method": "canonical",
-"preferred_label": "Judá"
-},
-{
 "id": "keyterm:Horn",
 "type": "keyterm",
 "confidence": 0.2409,
 "match_method": "canonical",
 "preferred_label": "chifre"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.2409,
+"match_method": "canonical",
+"preferred_label": "Judá"
 },
 {
 "id": "group:Judah",
@@ -846,6 +846,20 @@
 "confidence": 0.1809,
 "match_method": "canonical",
 "preferred_label": "Cordeiro"
+},
+{
+"id": "keyterm:Utterance",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "pronunciamento"
+},
+{
+"id": "group:Gentile",
+"type": "group",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Gentios"
 },
 {
 "id": "keyterm:Ardour",
@@ -869,18 +883,11 @@
 "preferred_label": "desonrar"
 },
 {
-"id": "keyterm:Utterance",
+"id": "keyterm:Sabbath",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "pronunciamento"
-},
-{
-"id": "group:Gentile",
-"type": "group",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Gentios"
+"preferred_label": "sábado"
 },
 {
 "id": "keyterm:HaveAVision",
@@ -890,13 +897,6 @@
 "preferred_label": "ter uma visão"
 },
 {
-"id": "keyterm:Sabbath",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "sábado"
-},
-{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.1105,
@@ -904,18 +904,11 @@
 "preferred_label": "altar"
 },
 {
-"id": "realia:Sackcloth",
+"id": "realia:TabernacleAltar",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "pano de saco"
-},
-{
-"id": "realia:MeasuringReed",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "caniço de medir"
+"preferred_label": "altar do tabernáculo"
 },
 {
 "id": "realia:StoneAltar",
@@ -925,11 +918,25 @@
 "preferred_label": "altar de pedra"
 },
 {
-"id": "realia:TabernacleAltar",
+"id": "realia:Sackcloth",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "altar do tabernáculo"
+"preferred_label": "pano de saco"
+},
+{
+"id": "flora:Vine",
+"type": "flora",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "videira"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "vinho"
 },
 {
 "id": "flora:Grain",
@@ -946,11 +953,11 @@
 "preferred_label": "altar do templo"
 },
 {
-"id": "realia:Wine",
+"id": "realia:Tent",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "vinho"
+"preferred_label": "tenda"
 },
 {
 "id": "realia:Bow",
@@ -960,11 +967,11 @@
 "preferred_label": "arco"
 },
 {
-"id": "realia:Tent",
+"id": "realia:MeasuringReed",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
-"preferred_label": "tenda"
+"preferred_label": "caniço de medir"
 },
 {
 "id": "realia:House",
@@ -972,13 +979,6 @@
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "casa"
-},
-{
-"id": "flora:Vine",
-"type": "flora",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "videira"
 }
 ]
 }
@@ -1012,13 +1012,6 @@
 "preferred_label": "chifre"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "Israel"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.375,
@@ -1026,11 +1019,18 @@
 "preferred_label": "Jerusalém"
 },
 {
-"id": "fauna:Lamb",
-"type": "fauna",
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "Israel"
+},
+{
+"id": "realia:Tent",
+"type": "realia",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "Cordeiro"
+"preferred_label": "tenda"
 },
 {
 "id": "realia:Bow",
@@ -1040,11 +1040,11 @@
 "preferred_label": "arco"
 },
 {
-"id": "realia:Tent",
-"type": "realia",
+"id": "fauna:Lamb",
+"type": "fauna",
 "confidence": 0.315,
 "match_method": "canonical",
-"preferred_label": "tenda"
+"preferred_label": "Cordeiro"
 }
 ]
 }
@@ -1123,13 +1123,6 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:AppointedFeast",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "festa fixa"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.6,
@@ -1137,11 +1130,32 @@
 "preferred_label": "SENHOR"
 },
 {
+"id": "keyterm:AppointedFeast",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "festa fixa"
+},
+{
+"id": "realia:TempleAltar",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "altar do templo"
+},
+{
 "id": "realia:Altar",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "altar"
+},
+{
+"id": "realia:TabernacleAltar",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "altar do tabernáculo"
 },
 {
 "id": "realia:StoneAltar",
@@ -1156,20 +1170,6 @@
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "casa"
-},
-{
-"id": "realia:TabernacleAltar",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "altar do tabernáculo"
-},
-{
-"id": "realia:TempleAltar",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "altar do templo"
 }
 ]
 }
@@ -1241,18 +1241,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "group:Gentile",
 "type": "group",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Gentios"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Instruction",
@@ -1544,6 +1544,13 @@
 "preferred_label": "cicuta"
 },
 {
+"id": "realia:Arrow",
+"type": "realia",
+"confidence": 0.1775,
+"match_method": "canonical",
+"preferred_label": "flecha"
+},
+{
 "id": "flora:Wormwood",
 "type": "flora",
 "confidence": 0.1775,
@@ -1551,11 +1558,11 @@
 "preferred_label": "absinto"
 },
 {
-"id": "realia:Arrow",
-"type": "realia",
-"confidence": 0.1775,
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1688,
 "match_method": "canonical",
-"preferred_label": "flecha"
+"preferred_label": "paz"
 },
 {
 "id": "keyterm:Complete",
@@ -1579,11 +1586,11 @@
 "preferred_label": "flecha"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.1688,
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 0.1088,
 "match_method": "canonical",
-"preferred_label": "paz"
+"preferred_label": "urso"
 },
 {
 "id": "flora:Chicory",
@@ -1593,13 +1600,6 @@
 "preferred_label": "ervas amargas"
 },
 {
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.1088,
-"match_method": "canonical",
-"preferred_label": "Leão"
-},
-{
 "id": "realia:Bow",
 "type": "realia",
 "confidence": 0.1088,
@@ -1607,18 +1607,18 @@
 "preferred_label": "arco"
 },
 {
-"id": "fauna:Bear",
-"type": "fauna",
-"confidence": 0.1088,
-"match_method": "canonical",
-"preferred_label": "urso"
-},
-{
 "id": "realia:HewnStone",
 "type": "realia",
 "confidence": 0.1088,
 "match_method": "canonical",
 "preferred_label": "pedra lavrada"
+},
+{
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.1088,
+"match_method": "canonical",
+"preferred_label": "Leão"
 }
 ]
 }
@@ -1659,41 +1659,6 @@
 "preferred_label": "Bondade"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "salvação"
-},
-{
-"id": "keyterm:Rebel",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "rebelar-se"
-},
-{
-"id": "keyterm:Arrow",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "flecha"
-},
-{
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "perdoar"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.1568,
-"match_method": "canonical",
-"preferred_label": "paz"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.1568,
@@ -1706,6 +1671,20 @@
 "confidence": 0.1568,
 "match_method": "canonical",
 "preferred_label": "Temor"
+},
+{
+"id": "keyterm:Salvation",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "salvação"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "paz"
 },
 {
 "id": "keyterm:Hope",
@@ -1722,11 +1701,32 @@
 "preferred_label": "resgatar"
 },
 {
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "perdoar"
+},
+{
+"id": "keyterm:Rebel",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "rebelar-se"
+},
+{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1568,
 "match_method": "canonical",
 "preferred_label": "íntegro"
+},
+{
+"id": "keyterm:Arrow",
+"type": "keyterm",
+"confidence": 0.1568,
+"match_method": "canonical",
+"preferred_label": "flecha"
 },
 {
 "id": "flora:PoisonousHemlock",
@@ -1743,13 +1743,6 @@
 "preferred_label": "cova"
 },
 {
-"id": "flora:Wormwood",
-"type": "flora",
-"confidence": 0.1536,
-"match_method": "canonical",
-"preferred_label": "absinto"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.1536,
@@ -1757,11 +1750,18 @@
 "preferred_label": "flecha"
 },
 {
-"id": "realia:Bow",
-"type": "realia",
+"id": "flora:Wormwood",
+"type": "flora",
+"confidence": 0.1536,
+"match_method": "canonical",
+"preferred_label": "absinto"
+},
+{
+"id": "flora:Chicory",
+"type": "flora",
 "confidence": 0.0968,
 "match_method": "canonical",
-"preferred_label": "arco"
+"preferred_label": "ervas amargas"
 },
 {
 "id": "fauna:Bird",
@@ -1778,18 +1778,11 @@
 "preferred_label": "urso"
 },
 {
-"id": "flora:Chicory",
-"type": "flora",
+"id": "realia:HewnStone",
+"type": "realia",
 "confidence": 0.0968,
 "match_method": "canonical",
-"preferred_label": "ervas amargas"
-},
-{
-"id": "fauna:Lion",
-"type": "fauna",
-"confidence": 0.0968,
-"match_method": "canonical",
-"preferred_label": "Leão"
+"preferred_label": "pedra lavrada"
 },
 {
 "id": "realia:Yoke",
@@ -1799,11 +1792,18 @@
 "preferred_label": "jugo"
 },
 {
-"id": "realia:HewnStone",
+"id": "realia:Bow",
 "type": "realia",
 "confidence": 0.0968,
 "match_method": "canonical",
-"preferred_label": "pedra lavrada"
+"preferred_label": "arco"
+},
+{
+"id": "fauna:Lion",
+"type": "fauna",
+"confidence": 0.0968,
+"match_method": "canonical",
+"preferred_label": "Leão"
 }
 ]
 }
@@ -1899,18 +1899,18 @@
 "preferred_label": "flecha"
 },
 {
-"id": "realia:Bow",
-"type": "realia",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "arco"
-},
-{
 "id": "realia:Arrow",
 "type": "realia",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "flecha"
+},
+{
+"id": "realia:Bow",
+"type": "realia",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "arco"
 }
 ]
 }
@@ -1937,18 +1937,18 @@
 "resource": [],
 "acai": [
 {
-"id": "flora:PoisonousHemlock",
-"type": "flora",
-"confidence": 0.54,
-"match_method": "canonical",
-"preferred_label": "cicuta"
-},
-{
 "id": "flora:Wormwood",
 "type": "flora",
 "confidence": 0.54,
 "match_method": "canonical",
 "preferred_label": "absinto"
+},
+{
+"id": "flora:PoisonousHemlock",
+"type": "flora",
+"confidence": 0.54,
+"match_method": "canonical",
+"preferred_label": "cicuta"
 }
 ]
 }
@@ -1982,18 +1982,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Complete",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "íntegro"
-},
-{
 "id": "keyterm:Kindness",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Bondade"
+},
+{
+"id": "keyterm:Complete",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "íntegro"
 }
 ]
 }
@@ -2041,18 +2041,18 @@
 "preferred_label": "salvação"
 },
 {
-"id": "keyterm:Hope",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "esperança"
-},
-{
 "id": "keyterm:Complete",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "íntegro"
+},
+{
+"id": "keyterm:Hope",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "esperança"
 },
 {
 "id": "realia:Yoke",
@@ -2140,18 +2140,18 @@
 "resource": [],
 "acai": [
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "keyterm:Salvation",
 "type": "keyterm",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "salvação"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 }
 ]
 }
@@ -2339,18 +2339,18 @@
 "preferred_label": "SENHOR"
 },
 {
-"id": "keyterm:Forgive",
-"type": "keyterm",
-"confidence": 0.3,
-"match_method": "canonical",
-"preferred_label": "perdoar"
-},
-{
 "id": "keyterm:Rebel",
 "type": "keyterm",
 "confidence": 0.3,
 "match_method": "canonical",
 "preferred_label": "rebelar-se"
+},
+{
+"id": "keyterm:Forgive",
+"type": "keyterm",
+"confidence": 0.3,
+"match_method": "canonical",
+"preferred_label": "perdoar"
 }
 ]
 }
@@ -2391,18 +2391,18 @@
 "preferred_label": "cova"
 },
 {
-"id": "keyterm:Redeem",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "resgatar"
-},
-{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "Temor"
+},
+{
+"id": "keyterm:Redeem",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "resgatar"
 },
 {
 "id": "fauna:Bird",
@@ -2443,18 +2443,18 @@
 "preferred_label": "cova"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.225,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.225,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.225,
+"match_method": "canonical",
+"preferred_label": "Temor"
 },
 {
 "id": "fauna:Bird",
@@ -2572,18 +2572,18 @@
 "preferred_label": "Jerusalém"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.3114,
-"match_method": "canonical",
-"preferred_label": "zelo"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3114,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.3114,
+"match_method": "canonical",
+"preferred_label": "zelo"
 },
 {
 "id": "keyterm:Sin",
@@ -2600,13 +2600,6 @@
 "preferred_label": "Edom"
 },
 {
-"id": "keyterm:Stain",
-"type": "keyterm",
-"confidence": 0.1795,
-"match_method": "canonical",
-"preferred_label": "manchar"
-},
-{
 "id": "place:Uz",
 "type": "place",
 "confidence": 0.1795,
@@ -2614,25 +2607,18 @@
 "preferred_label": "Uz"
 },
 {
+"id": "keyterm:Stain",
+"type": "keyterm",
+"confidence": 0.1795,
+"match_method": "canonical",
+"preferred_label": "manchar"
+},
+{
 "id": "keyterm:BelieveIn",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "crer em"
-},
-{
-"id": "place:Sodom",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Sodoma"
-},
-{
-"id": "keyterm:Anointed",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "ungido"
 },
 {
 "id": "keyterm:KindlyDisposed",
@@ -2656,6 +2642,13 @@
 "preferred_label": "contaminação"
 },
 {
+"id": "keyterm:Anointed",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "ungido"
+},
+{
 "id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.1705,
@@ -2670,11 +2663,11 @@
 "preferred_label": "íntegro"
 },
 {
-"id": "fauna:Ostrich",
-"type": "fauna",
-"confidence": 0.1195,
+"id": "place:Sodom",
+"type": "place",
+"confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "avestruz"
+"preferred_label": "Sodoma"
 },
 {
 "id": "fauna:Jackal",
@@ -2682,6 +2675,13 @@
 "confidence": 0.1195,
 "match_method": "canonical",
 "preferred_label": "chacal"
+},
+{
+"id": "fauna:Ostrich",
+"type": "fauna",
+"confidence": 0.1195,
+"match_method": "canonical",
+"preferred_label": "avestruz"
 },
 {
 "id": "realia:PurpleCloth",
@@ -2836,18 +2836,18 @@
 "resource": [],
 "acai": [
 {
-"id": "keyterm:BelieveIn",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "crer em"
-},
-{
 "id": "place:Jerusalem",
 "type": "place",
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "Jerusalém"
+},
+{
+"id": "keyterm:BelieveIn",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "crer em"
 }
 ]
 }
@@ -3002,20 +3002,6 @@
 "preferred_label": "Pecar"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "zelo"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.375,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
 "id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.375,
@@ -3028,6 +3014,20 @@
 "confidence": 0.375,
 "match_method": "canonical",
 "preferred_label": "íntegro"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "zelo"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.375,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
 }
 ]
 }
@@ -3061,27 +3061,6 @@
 "preferred_label": "Pecar"
 },
 {
-"id": "keyterm:Ardour",
-"type": "keyterm",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "zelo"
-},
-{
-"id": "place:Edom",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Edom"
-},
-{
-"id": "place:Jerusalem",
-"type": "place",
-"confidence": 0.6,
-"match_method": "canonical",
-"preferred_label": "Jerusalém"
-},
-{
 "id": "keyterm:Appoint",
 "type": "keyterm",
 "confidence": 0.6,
@@ -3094,6 +3073,27 @@
 "confidence": 0.6,
 "match_method": "canonical",
 "preferred_label": "íntegro"
+},
+{
+"id": "keyterm:Ardour",
+"type": "keyterm",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "zelo"
+},
+{
+"id": "place:Jerusalem",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Jerusalém"
+},
+{
+"id": "place:Edom",
+"type": "place",
+"confidence": 0.6,
+"match_method": "canonical",
+"preferred_label": "Edom"
 }
 ]
 }
@@ -3148,32 +3148,11 @@
 "preferred_label": "Tribo de Judá"
 },
 {
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Assíria"
-},
-{
-"id": "keyterm:RoundDance",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "Dança de Roda"
-},
-{
 "id": "keyterm:Ardour",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
 "preferred_label": "zelo"
-},
-{
-"id": "keyterm:Possess",
-"type": "keyterm",
-"confidence": 0.1705,
-"match_method": "canonical",
-"preferred_label": "fazer possuir"
 },
 {
 "id": "place:Egypt",
@@ -3183,11 +3162,25 @@
 "preferred_label": "Egito"
 },
 {
-"id": "keyterm:Woe",
+"id": "keyterm:RoundDance",
 "type": "keyterm",
 "confidence": 0.1705,
 "match_method": "canonical",
-"preferred_label": "Ai"
+"preferred_label": "Dança de Roda"
+},
+{
+"id": "keyterm:Possess",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "fazer possuir"
+},
+{
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Assíria"
 },
 {
 "id": "person:Judah.4",
@@ -3197,18 +3190,25 @@
 "preferred_label": "Judá"
 },
 {
+"id": "keyterm:Woe",
+"type": "keyterm",
+"confidence": 0.1705,
+"match_method": "canonical",
+"preferred_label": "Ai"
+},
+{
+"id": "realia:Crown",
+"type": "realia",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "coroa"
+},
+{
 "id": "realia:Money",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "Dinheiro"
-},
-{
-"id": "fauna:Jackal",
-"type": "fauna",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "chacal"
 },
 {
 "id": "realia:Hand-mill",
@@ -3218,18 +3218,18 @@
 "preferred_label": "moinho de mão"
 },
 {
+"id": "fauna:Jackal",
+"type": "fauna",
+"confidence": 0.1105,
+"match_method": "canonical",
+"preferred_label": "chacal"
+},
+{
 "id": "realia:House",
 "type": "realia",
 "confidence": 0.1105,
 "match_method": "canonical",
 "preferred_label": "casa"
-},
-{
-"id": "realia:Crown",
-"type": "realia",
-"confidence": 0.1105,
-"match_method": "canonical",
-"preferred_label": "coroa"
 }
 ]
 }
@@ -3300,18 +3300,18 @@
 "preferred_label": "Ai"
 },
 {
-"id": "realia:Hand-mill",
-"type": "realia",
-"confidence": 0.165,
-"match_method": "canonical",
-"preferred_label": "moinho de mão"
-},
-{
 "id": "realia:Crown",
 "type": "realia",
 "confidence": 0.165,
 "match_method": "canonical",
 "preferred_label": "coroa"
+},
+{
+"id": "realia:Hand-mill",
+"type": "realia",
+"confidence": 0.165,
+"match_method": "canonical",
+"preferred_label": "moinho de mão"
 }
 ]
 }
